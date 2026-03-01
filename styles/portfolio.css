@@ -1,4 +1,56 @@
-.open-sans-font {
-  font-family: "Open Sans", sans-serif;
+* {
+  margin: 0;
+}
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
+}
+#project {
+  background: url(../images/banner/banner1.png);
+  width: 1600px;
+  height: 808px;
+}
+#project .project-section {
+  padding: 216px 230px 364px 885px;
+  align-items: right;
+}
+.project-section .project-info h1 {
+  font-size: 65px;
+  font-weight: bold;
+  color: #151414;
+  width: 525px;
+  height: 228px;
+  text-align: right;
+}
+.project-section .project-info p {
+  width: 494px;
+  height: 78px;
+  text-align: right;
+  margin-top: 24px;
+  margin-left: 31px;
+}
+.project-section .project-info button {
+  background-color: #f15b22;
+  color: #ffffff;
+  width: 160px;
+  height: 64px;
+  text-align: center;
+  border-radius: 5px;
+  margin-top: 32px;
+  margin-left: 365px;
+}
+#section{
+  background: url(../images/person.png);
+  width: 569px;
+  height: 723px;
+  margin-top: 131px;
+  margin-left: 194px;
+}
+#section .nav-section{
+  max-width: 1600px;
+  max-height: 808px;
+  padding: 370px 650px 334px;
+  width: 416px;
+  height: 400px;
+  text-align: left;
 }
